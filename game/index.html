@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Lanternwood — a survival game</title>
+<style>
+  html, body { margin: 0; padding: 0; height: 100%; background: #0d1210; overflow: hidden; }
+  canvas { display: block; width: 100vw; height: 100vh; }
+  .visually-hidden {
+    position: absolute; width: 1px; height: 1px;
+    clip-path: inset(50%); overflow: hidden; white-space: nowrap;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720"></canvas>
+<p id="status" class="visually-hidden" aria-live="polite">Lanternwood. Loading.</p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
